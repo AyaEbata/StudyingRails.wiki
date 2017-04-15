@@ -21,3 +21,4 @@ end
     - http://morizyun.github.io/blog/active-record-rails-beginner-tutorial/
 - `rails console`ってのがあるよ（なんか試しに打ってみるときとかに使えるってやつ…？？？
 - ログイン機能をつけるための`devise`ってgemがあるよー
+- `Gemfile`追加したら、`$ bundle install`
