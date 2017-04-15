@@ -20,3 +20,4 @@ end
 - DBへの登録
     - http://morizyun.github.io/blog/active-record-rails-beginner-tutorial/
 - `rails console`ってのがあるよ（なんか試しに打ってみるときとかに使えるってやつ…？？？
+- ログイン機能をつけるための`devise`ってgemがあるよー
