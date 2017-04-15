@@ -14,4 +14,5 @@ end
     - `$ rails g model モデル名 フィールド:型`
     - 例: `$ rails g model Note title:string content:string`
     - （からの`$ rake db:migrate`）
+    - 上記のコマンド打つと、`notes`ってゆーテーブルができる
     - 参考: http://qiita.com/zaru/items/cde2c46b6126867a1a64
