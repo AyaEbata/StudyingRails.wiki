@@ -17,3 +17,4 @@ end
     - （からの`$ rake db:migrate`）
     - 上記のコマンド打つと、`notes`ってゆーテーブルができる
     - 参考: http://qiita.com/zaru/items/cde2c46b6126867a1a64
+- `rails console`ってのがあるよ
