@@ -9,3 +9,4 @@ end
 みたいに書くらしいー
 - `presence: true`で、値が入っている時に行けるようになる
 - `uniqueness: true`で、ユニークにできる
+- SQLiteの起動 `$ rails db`
