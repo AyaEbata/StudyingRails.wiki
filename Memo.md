@@ -10,3 +10,8 @@ end
 - `presence: true`で、値が入っている時に行けるようになる
 - `uniqueness: true`で、ユニークにできる
 - SQLiteの起動 `$ rails db`
+- テーブルを作る
+    - `$ rails g model モデル名 フィールド:型`
+    - 例: `$ rails g model Note title:string content:string`
+    - （からの`$ rake db:migrate`）
+    - 参考: http://qiita.com/zaru/items/cde2c46b6126867a1a64
